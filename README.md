@@ -1,58 +1,70 @@
-# Learn Data Structures 
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="design/wordmark-dark.svg">
+    <img src="design/wordmark.svg" width="420" alt="data structures">
+  </picture>
+</h1>
 
-This repository contains a collection of fundamental data structures and algorithms implemented in C++ and Java. It serves as a practical reference and educational resource for understanding core computer science concepts.
+<p align="center"><b>Learn how computers keep things in order.</b><br>Lists, trees and graphs, in C++ and Java.</p>
 
-## Project Structure
 
-The repository is organized into two main directories, one for each programming language:
+These are small programs that show one idea each. Read one, run it, change something, and see what happens.
 
--   `cpp/`: Contains C++ implementations.
--   `java/`: Contains various Java projects, primarily structured for Apache NetBeans.
+## What you can learn
 
-## C++ Implementations
+**To keep things in a line**
 
-The `cpp/` directory showcases basic and recursive implementations of common data structures.
+- A list where each item points to the next: [`LinkedList.cpp`](cpp/LinkedList.cpp)
+- One you can walk both ways, with patients waiting for a vaccine: [`DoubleList.cpp`](cpp/DoubleList.cpp)
+- One that never ends, with football players: [`CircularList.cpp`](cpp/CircularList.cpp)
 
-### Data Structures
--   **`LinkedList.cpp`**: A standard singly linked list with operations for insertion, deletion, searching, and traversal.
--   **`DoubleList.cpp`**: A doubly linked list. The example application manages a priority queue for patient vaccinations based on profession (medico) and age.
--   **`CircularList.cpp`**: A circular linked list implementation demonstrated with a list of `Jugador` (player) objects.
+**To solve a problem by solving a smaller one**
 
-### Recursive Implementations
-The `cpp/recursive/` subdirectory contains examples of solving problems using recursion.
--   **`LinkedList.cpp`**: A recursive implementation of a linked list, including methods for printing in reverse order.
--   **`Matrix.cpp`**: Functions for recursively filling and displaying 2D arrays (matrices), including printing the main diagonal.
--   **`Vector.cpp`**: A set of recursive functions for vector (array) operations like sum, count, search, and reverse printing.
+- Lists, tables and arrays with recursion: [`cpp/recursive`](cpp/recursive)
 
-## Java Implementations
+**To sort and search**
 
-The `java/` directory consists of several Apache NetBeans projects, each focusing on a specific data structure or algorithm.
+- Bubble, selection, quicksort and heapsort, and linear and binary search: [`java/vector`](java/vector)
+- The same ideas with [cars](java/cars), [employees](java/employees) and [products](java/products)
 
-### Vector and Sorting/Searching
--   **`vector/`**: A simple project demonstrating various sorting and searching algorithms on an integer array.
-    -   **Sorting**: Bubble Sort, Selection Sort, Quicksort, Heapsort.
-    -   **Searching**: Linear Search, Binary Search.
+**To keep things in a tree**
 
-### Lists and Collections
--   **`cars/`**: A console application managing a list of `Car` objects. It provides implementations of `bubbleSort` (by model) and `selectSort` (by price).
--   **`employees/`**: Manages a `LinkedList` of `Employee` objects. It showcases sorting using `Comparable` (by code) and `Comparator` (by name), alongside binary and linear search implementations.
--   **`products/`**: A Swing-based GUI application (using `JOptionPane`) for managing a product inventory. This project demonstrates:
-    -   **Sorting**: Quicksort (by reference), Heapsort (by name), and `Comparator`-based sort (by price).
-    -   **Searching**: Linear search (by reference) and binary search (by name).
+- What a binary tree is: [`arbin`](java/bintree/arbin) and [`intarbin`](java/bintree/intarbin)
+- A tree that stays sorted, so searching is fast: [`sortedintarbin`](java/bintree/sortedintarbin)
+- A music collection that uses one: [`songs`](java/bintree/songs)
 
-### Binary Trees
--   **`bintree/arbin/`**: Defines a generic interface `Arbin<E>` and a basic node class `ArbinNode<E>` for binary trees.
--   **`bintree/intarbin/`**: An implementation of an unbalanced binary tree for integers, with methods for calculating weight, height, and retrieving leaves.
--   **`bintree/sortedintarbin/`**: Implements a Binary Search Tree (BST) for integers, including methods for adding, searching, and removing elements while maintaining order.
--   **`bintree/songs/`**: A practical application using a Binary Search Tree to manage a collection of `Song` objects. It supports adding, searching, removing, and finding the song with the maximum length. Data is persisted to a file (`songs.obj`).
+**To connect things**
 
-### Graphs
--   **`graphs/`**: A comprehensive project covering graph data structures and related algorithms.
-    -   **Representation**: An interface `Graph<E>` and a `MatrixGraph<E>` adjacency matrix implementation.
-    -   **Search Algorithms**: Implementations of Breadth-First Search (`BreadthFirstSearch`) and Depth-First Search (`DepthFirstSearch`).
-    -   **Shortest Path Algorithms**:
-        -   **`Dijkstra.java`**: Finds the shortest path from a single source vertex to all other vertices.
-        -   **`Floyd.java`**: Implements the Floyd-Warshall algorithm to find all-pairs shortest paths.
-    -   **Applications**:
-        -   `neighbs/`: A a console application that models relationships between neighborhoods.
-        -   `strings/`: A simple driver class to demonstrate graph algorithms using string vertices.
+- Graphs, and two ways to explore them (BFS and DFS): [`java/graphs`](java/graphs)
+- The shortest way from one place to the rest (Dijkstra), and between all of them (Floyd-Warshall)
+- Neighbourhoods and the roads between them: [`neighbs`](java/graphs/src/neighbs)
+
+## Where to start
+
+If you're new, follow this order: `LinkedList.cpp`, `cpp/recursive`, `java/vector`, `sortedintarbin`, and then `java/graphs`.
+
+## Get it
+
+```sh
+git clone https://github.com/dejesusbg/data-structures.git && cd data-structures
+```
+
+**For C++,** you need a compiler like `g++`. Pick a file and run it:
+
+```sh
+g++ cpp/LinkedList.cpp -o list && ./list
+```
+
+**For Java,** open one of the folders in `java` with [Apache NetBeans](https://netbeans.apache.org), and press **Run**.
+
+## Questions
+
+**Which language are they in?** The code is in English, and what you see on the screen is mostly in Spanish.
+
+**Should I use these in a real project?** No. C++ and Java already come with better ones. These are for understanding how they work.
+
+**Why do some folders have `build` and `dist`?** NetBeans creates them. You can ignore them.
+
+## Want to help?
+
+[Open an issue](https://github.com/dejesusbg/data-structures/issues) if you find a mistake, or if something isn't clear.
