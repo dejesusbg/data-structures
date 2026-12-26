@@ -68,3 +68,5 @@ g++ cpp/LinkedList.cpp -o list && ./list
 ## Want to help?
 
 [Open an issue](https://github.com/dejesusbg/data-structures/issues) if you find a mistake, or if something isn't clear.
+
+[MIT license](LICENSE)
